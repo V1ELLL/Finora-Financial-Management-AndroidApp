@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Brand Colors -->
+    <color name="finora_blue">#2563EB</color>
+    <color name="finora_blue_dark">#1D4ED8</color>
+    <color name="finora_blue_light">#DBEAFE</color>
+    <color name="finora_blue_50">#EFF6FF</color>
+
+    <!-- Income / Expense Colors -->
+    <color name="income_green">#16A34A</color>
+    <color name="income_green_bg">#DCFCE7</color>
+    <color name="expense_red">#DC2626</color>
+    <color name="expense_red_bg">#FEE2E2</color>
+
+    <!-- Transfer Colors -->
+    <color name="transfer_blue">#0284C7</color>
+    <color name="transfer_blue_bg">#E0F2FE</color>
+
+    <!-- Background Colors -->
+    <color name="bg_primary">#F8FAFC</color>
+    <color name="bg_white">#FFFFFF</color>
+    <color name="bg_surface">#FFFFFF</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_subtle">#F1F5F9</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="text_tertiary">#94A3B8</color>
+    <color name="text_muted">#CBD5E1</color>
+
+    <!-- Border Colors -->
+    <color name="border_light">#E2E8F0</color>
+    <color name="border_medium">#CBD5E1</color>
+    <color name="progress_track">#E2E8F0</color>
+
+    <!-- Slate Colors -->
+    <color name="slate_50">#F8FAFC</color>
+    <color name="slate_100">#F1F5F9</color>
+    <color name="slate_200">#E2E8F0</color>
+    <color name="slate_400">#94A3B8</color>
+    <color name="slate_500">#64748B</color>
+    <color name="slate_600">#475569</color>
+    <color name="slate_700">#334155</color>
+    <color name="slate_800">#1E293B</color>
+    <color name="slate_900">#0F172A</color>
+
+    <!-- Status Bar -->
+    <color name="status_bar">#1D4ED8</color>
+    <color name="nav_bar">#FFFFFF</color>
+
+    <!-- Category Colors -->
+    <color name="cat_food">#DC2626</color>
+    <color name="cat_transport">#2563EB</color>
+    <color name="cat_shopping">#7C3AED</color>
+    <color name="cat_bills">#D97706</color>
+    <color name="cat_entertainment">#EC4899</color>
+    <color name="cat_health">#059669</color>
+    <color name="cat_education">#0284C7</color>
+    <color name="cat_other_exp">#64748B</color>
+    <color name="cat_salary">#16A34A</color>
+    <color name="cat_freelance">#0D9488</color>
+    <color name="cat_invest">#2563EB</color>
+    <color name="cat_bonus">#D97706</color>
+    <color name="cat_other_inc">#8B5CF6</color>
+
+    <!-- Savings Goal Colors -->
+    <color name="savings_teal">#0D9488</color>
+    <color name="wallet_cash">#16A34A</color>
+    <color name="wallet_bank">#2563EB</color>
+    <color name="wallet_ewallet">#0073AE</color>
+
+    <!-- Pin Screen Colors -->
+    <color name="pin_dot_empty">#E2E8F0</color>
+    <color name="pin_dot_filled">#2563EB</color>
+
+    <!-- Transparent -->
+    <color name="transparent">#00000000</color>
+
+    <!-- Overlay -->
+    <color name="scrim">#B3000000</color>
+
+    <!-- Material Component Overrides -->
+    <color name="colorPrimary">#2563EB</color>
+    <color name="colorPrimaryDark">#1D4ED8</color>
+    <color name="colorAccent">#2563EB</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorOnSurface">#0F172A</color>
+    <color name="colorBackground">#F8FAFC</color>
+
+    <!-- Semantic Theme Tokens (Preserves exact Light Mode appearance) -->
+    <color name="btn_primary_text">#FFFFFF</color>
+    <color name="toolbar_bg">#2563EB</color>
+    <color name="toolbar_title">#FFFFFF</color>
+    <color name="toolbar_subtitle">#BBDEFB</color>
+    <color name="hero_label">#93C5FD</color>
+    <color name="hero_balance_text">#FFFFFF</color>
+    <color name="hero_banner_bg">#15FFFFFF</color>
+    <color name="hero_banner_label">#BFDBFE</color>
+    <color name="income_green_border">#BBF7D0</color>
+    <color name="income_chip_text">#166534</color>
+    <color name="expense_red_border">#FECACA</color>
+    <color name="expense_chip_text">#991B1B</color>
+    <color name="transfer_blue_border">#0284C7</color>
+    <color name="bg_segment">#F1F5F9</color>
+    <color name="bg_segment_selected">#FFFFFF</color>
+    <color name="elevated_surface">#FFFFFF</color>
+    <color name="bg_nested_item">#FFFFFF</color>
+    <color name="bg_nested_border">#E2E8F0</color>
+    <color name="donut_center_amount">#1E293B</color>
+    <color name="donut_divider">#FFFFFF</color>
+</resources>

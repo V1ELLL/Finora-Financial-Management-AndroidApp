@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Brand / Accent Colors (Deep Charcoal Theme keeps Finora Blue Identity) -->
+    <color name="finora_blue">#3B82F6</color>
+    <color name="finora_blue_dark">#2563EB</color>
+    <color name="finora_blue_light">#1E3A5F</color>
+    <color name="finora_blue_50">#172554</color>
+    <color name="accent_secondary">#60A5FA</color>
+
+    <!-- Income / Expense Colors -->
+    <color name="income_green">#4ADE80</color>
+    <color name="income_green_bg">#112A22</color>
+    <color name="income_green_border">#1E4D3B</color>
+    <color name="income_chip_text">#4ADE80</color>
+
+    <color name="expense_red">#F87171</color>
+    <color name="expense_red_bg">#2D1519</color>
+    <color name="expense_red_border">#5C2229</color>
+    <color name="expense_chip_text">#F87171</color>
+
+    <!-- Transfer Colors -->
+    <color name="transfer_blue">#38BDF8</color>
+    <color name="transfer_blue_bg">#0F293A</color>
+    <color name="transfer_blue_border">#0284C7</color>
+
+    <!-- Deep Charcoal & Dark Gray Background Hierarchy -->
+    <color name="bg_primary">#070A12</color>
+    <color name="bg_white">#101522</color>
+    <color name="bg_surface">#101522</color>
+    <color name="bg_card">#101522</color>
+    <color name="bg_subtle">#1F2937</color>
+    <color name="bg_segment">#1F2937</color>
+    <color name="bg_segment_selected">#273244</color>
+    <color name="elevated_surface">#273244</color>
+    <color name="bg_nested_item">#1F2937</color>
+    <color name="bg_nested_border">#374151</color>
+
+    <!-- Text Hierarchy -->
+    <color name="text_primary">#F9FAFB</color>
+    <color name="text_secondary">#9CA3AF</color>
+    <color name="text_tertiary">#6B7280</color>
+    <color name="text_muted">#6B7280</color>
+    <color name="btn_primary_text">#FFFFFF</color>
+
+    <!-- Border & Divider Colors -->
+    <color name="border_light">#374151</color>
+    <color name="border_medium">#4B5563</color>
+    <color name="progress_track">#1F2937</color>
+
+    <!-- Slate / Gray Mappings for Dark Mode -->
+    <color name="slate_50">#070A12</color>
+    <color name="slate_100">#101522</color>
+    <color name="slate_200">#1F2937</color>
+    <color name="slate_400">#6B7280</color>
+    <color name="slate_500">#9CA3AF</color>
+    <color name="slate_600">#D1D5DB</color>
+    <color name="slate_700">#E5E7EB</color>
+    <color name="slate_800">#F3F4F6</color>
+    <color name="slate_900">#F9FAFB</color>
+
+    <!-- System Bars, Toolbar & Hero Card Tokens -->
+    <color name="status_bar">#070A12</color>
+    <color name="nav_bar">#101522</color>
+    <color name="toolbar_bg">#101522</color>
+    <color name="toolbar_title">#F9FAFB</color>
+    <color name="toolbar_subtitle">#9CA3AF</color>
+    <color name="hero_label">#9CA3AF</color>
+    <color name="hero_balance_text">#F9FAFB</color>
+    <color name="hero_banner_bg">#1F2937</color>
+    <color name="hero_banner_label">#9CA3AF</color>
+    <color name="donut_center_amount">#F9FAFB</color>
+    <color name="donut_divider">#101522</color>
+
+    <!-- Category Colors (Distinguishable & Crisp on Deep Charcoal) -->
+    <color name="cat_food">#F87171</color>
+    <color name="cat_transport">#60A5FA</color>
+    <color name="cat_shopping">#C084FC</color>
+    <color name="cat_bills">#FBBF24</color>
+    <color name="cat_entertainment">#F472B6</color>
+    <color name="cat_health">#34D399</color>
+    <color name="cat_education">#38BDF8</color>
+    <color name="cat_other_exp">#9CA3AF</color>
+    <color name="cat_salary">#4ADE80</color>
+    <color name="cat_freelance">#2DD4BF</color>
+    <color name="cat_invest">#60A5FA</color>
+    <color name="cat_bonus">#FBBF24</color>
+    <color name="cat_other_inc">#A78BFA</color>
+
+    <!-- Savings Goal & Wallet Colors -->
+    <color name="savings_teal">#2DD4BF</color>
+    <color name="wallet_cash">#4ADE80</color>
+    <color name="wallet_bank">#60A5FA</color>
+    <color name="wallet_ewallet">#38BDF8</color>
+
+    <!-- Pin Screen Colors -->
+    <color name="pin_dot_empty">#374151</color>
+    <color name="pin_dot_filled">#3B82F6</color>
+
+    <!-- Transparent & Overlay -->
+    <color name="transparent">#00000000</color>
+    <color name="scrim">#B3000000</color>
+
+    <!-- Material Component Overrides -->
+    <color name="colorPrimary">#3B82F6</color>
+    <color name="colorPrimaryDark">#2563EB</color>
+    <color name="colorAccent">#60A5FA</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorSurface">#101522</color>
+    <color name="colorOnSurface">#F9FAFB</color>
+    <color name="colorBackground">#070A12</color>
+</resources>

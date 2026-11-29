@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Finora</string>
+    <string name="app_full_name">Finora - Financial Management</string>
+    <string name="app_version">v2.4</string>
+
+    <!-- Navigation -->
+    <string name="nav_beranda">Beranda</string>
+    <string name="nav_transaksi">Transaksi</string>
+    <string name="nav_statistik">Statistik</string>
+    <string name="nav_profil">Profil</string>
+
+    <!-- Common -->
+    <string name="btn_save">Simpan</string>
+    <string name="btn_cancel">Batal</string>
+    <string name="btn_delete">Hapus</string>
+    <string name="btn_edit">Ubah</string>
+    <string name="btn_add">Tambah</string>
+    <string name="btn_close">Tutup</string>
+    <string name="btn_confirm">Konfirmasi</string>
+    <string name="btn_reset_filter">Reset Semua Filter</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Finora</string>
+    <string name="total_balance">Total Saldo</string>
+    <string name="monthly_income">Pemasukan Bulan Ini</string>
+    <string name="monthly_expense">Pengeluaran Bulan Ini</string>
+    <string name="recent_transactions">Transaksi Terbaru</string>
+    <string name="see_all">Semua</string>
+    <string name="no_transactions">Belum ada transaksi tercatat. Tekan tombol + untuk mencatat.</string>
+    <string name="add_transaction">Tambah Transaksi</string>
+    <string name="balance_hidden">••••••</string>
+
+    <!-- Transactions -->
+    <string name="transaction_history">Riwayat Transaksi</string>
+    <string name="add_new_transaction">Tambah Transaksi Baru</string>
+    <string name="edit_transaction">Ubah Transaksi</string>
+    <string name="transaction_amount">Nominal Transaksi</string>
+    <string name="transaction_category">Pilih Kategori</string>
+    <string name="transaction_wallet">Sumber Dompet / Rekening</string>
+    <string name="transaction_date">Tanggal</string>
+    <string name="transaction_time">Waktu</string>
+    <string name="transaction_note">Catatan (Opsional)</string>
+    <string name="transaction_note_hint">Contoh: Makan siang dengan rekan kerja</string>
+    <string name="transaction_income">Pemasukan</string>
+    <string name="transaction_expense">Pengeluaran</string>
+    <string name="record_transaction">Catat Transaksi</string>
+    <string name="save_changes">Simpan Perubahan</string>
+    <string name="search_hint">Cari transaksi atau catatan...</string>
+    <string name="filter_all">Semua</string>
+    <string name="filter_wallet">Semua Dompet</string>
+    <string name="filter_category">Semua Kategori</string>
+    <string name="export_csv">Ekspor CSV</string>
+    <string name="no_results">Tidak ada transaksi ditemukan</string>
+    <string name="no_results_hint">Coba sesuaikan kata kunci pencarian atau filter yang Anda pilih.</string>
+    <string name="confirm_delete_transaction">Hapus transaksi ini?</string>
+    <string name="transaction_deleted">Transaksi telah dihapus.</string>
+    <string name="transaction_saved">Transaksi berhasil dicatat!</string>
+    <string name="transaction_updated">Transaksi berhasil diperbarui!</string>
+    <string name="error_invalid_amount">Masukkan nominal transaksi yang valid.</string>
+    <string name="error_select_category">Pilih kategori transaksi.</string>
+    <string name="error_select_wallet">Pilih dompet pembayaran.</string>
+
+    <!-- Statistics -->
+    <string name="statistics_title">Analisis Keuangan</string>
+    <string name="period_month">Bulan Ini</string>
+    <string name="period_week">7 Hari</string>
+    <string name="period_year">Tahun Ini</string>
+    <string name="cashflow">Arus Kas</string>
+    <string name="total_income">Total Pemasukan</string>
+    <string name="total_expense">Total Pengeluaran</string>
+    <string name="surplus">Surplus</string>
+    <string name="deficit">Defisit</string>
+    <string name="expense_distribution">Distribusi Pengeluaran per Kategori</string>
+    <string name="no_expense_data">Belum ada pengeluaran pada periode ini.</string>
+    <string name="expense_trend">Tren Pengeluaran 7 Hari Terakhir</string>
+    <string name="category_detail">Rincian Semua Kategori</string>
+    <string name="transactions_count">%d transaksi</string>
+    <string name="scale_limit">Batas Skala:</string>
+    <string name="total_label">Total</string>
+    <string name="percentage_total">%s%% dari total</string>
+
+    <!-- Budget -->
+    <string name="budget_title">Anggaran Bulan Ini</string>
+    <string name="budget_safe">Aman</string>
+    <string name="budget_warning">Perhatian</string>
+    <string name="budget_overbudget">Overbudget</string>
+    <string name="budget_remaining">sisa dari</string>
+    <string name="set_budget">Atur Anggaran</string>
+    <string name="budget_saved">Batas anggaran berhasil disimpan.</string>
+    <string name="budget_deleted">Anggaran dihapus.</string>
+    <string name="budget_limit_hint">Batas anggaran bulanan (Rp)</string>
+    <string name="no_budgets">Belum ada anggaran yang ditetapkan. Ketuk kategori pengeluaran untuk mengatur batas.</string>
+
+    <!-- Savings -->
+    <string name="savings_title">Target Tabungan</string>
+    <string name="add_savings_goal">Tambah Target Baru</string>
+    <string name="savings_goal_title">Nama Target</string>
+    <string name="savings_goal_target">Jumlah Target (Rp)</string>
+    <string name="savings_goal_deadline">Tanggal Target</string>
+    <string name="deposit">Setor Dana</string>
+    <string name="withdraw">Tarik Dana</string>
+    <string name="deposit_amount">Jumlah setoran (Rp)</string>
+    <string name="withdraw_amount">Jumlah penarikan (Rp)</string>
+    <string name="deposit_note">Catatan setoran</string>
+    <string name="savings_deposited">Setoran tabungan berhasil dicatat!</string>
+    <string name="savings_withdrawn">Penarikan dana tabungan berhasil dicatat!</string>
+    <string name="savings_goal_created">Target tabungan baru berhasil dibuat!</string>
+    <string name="insufficient_savings">Saldo tabungan tidak cukup untuk penarikan.</string>
+
+    <!-- Wallets -->
+    <string name="wallets_title">Daftar Dompet</string>
+    <string name="add_wallet">Tambah Dompet Baru</string>
+    <string name="edit_wallet">Ubah Dompet</string>
+    <string name="wallet_name">Nama Dompet / Akun</string>
+    <string name="wallet_name_hint">Contoh: Dompet Kas, Mandiri, OVO</string>
+    <string name="wallet_type">Jenis Dompet</string>
+    <string name="wallet_balance">Saldo Saat Ini</string>
+    <string name="wallet_cash">Kas Tunai (Cash)</string>
+    <string name="wallet_bank">Rekening Bank</string>
+    <string name="wallet_ewallet">E-Wallet (GoPay, OVO, ShopeePay)</string>
+    <string name="wallet_added">Dompet %s berhasil ditambahkan!</string>
+    <string name="wallet_updated">Data dompet berhasil diperbarui.</string>
+    <string name="wallet_deleted">Dompet berhasil dihapus.</string>
+    <string name="confirm_delete_wallet">Hapus dompet %s?</string>
+    <string name="manage_wallets">Kelola Dompet</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Profil &amp; Pengaturan</string>
+    <string name="local_protected">Akun Lokal Terproteksi (Offline)</string>
+    <string name="security_title">Keamanan &amp; PIN Finora</string>
+    <string name="security_subtitle">Enkripsi AES-256 Bit di perangkat</string>
+    <string name="security_method">Metode Keamanan</string>
+    <string name="pin_method">6-Digit PIN</string>
+    <string name="pin_method_biometric">6-Digit PIN + Biometrik</string>
+    <string name="last_pin_update">Waktu Pembaruan Terakhir</string>
+    <string name="biometric_auth">Otorisasi Biometrik</string>
+    <string name="protected_badge">Terproteksi</string>
+    <string name="change_pin">Ubah PIN 6-Digit</string>
+    <string name="pin_status">Status Proteksi</string>
+    <string name="lock_app">Kunci Aplikasi Sekarang</string>
+    <string name="backup_title">Cadangkan &amp; Ekspor Data</string>
+    <string name="backup_subtitle">100%% Offline tanpa server atau cloud</string>
+    <string name="export_transactions_csv">Ekspor Semua Transaksi ke CSV</string>
+    <string name="export_csv_hint">Kompatibel dengan Microsoft Excel dan spreadsheet lokal</string>
+    <string name="download_backup">Unduh Cadangan Database (.json)</string>
+    <string name="download_backup_hint">Menyimpan transaksi, dompet, kategori, anggaran &amp; target</string>
+    <string name="restore_backup">Pulihkan dari File Cadangan</string>
+    <string name="restore_backup_hint">Pilih file .json cadangan Finora untuk diimpor</string>
+    <string name="app_info">Finora v2.4 • Offline Personal Financial Suite</string>
+    <string name="app_info_detail">Arsitektur lokal SQLite Room Engine. Tidak ada telemetri, iklan, ataupun koneksi internet eksternal.</string>
+    <string name="reset_data">Atur Ulang Data ke Awal</string>
+    <string name="confirm_reset">Apakah Anda yakin ingin mengatur ulang data ke kondisi awal demonstrasi?</string>
+    <string name="data_reset">Data dikembalikan ke pengaturan awal.</string>
+    <string name="backup_exported">File cadangan lokal berhasil diunduh!</string>
+    <string name="backup_restored">Data cadangan berhasil dipulihkan secara penuh!</string>
+    <string name="backup_error">Format file cadangan tidak valid atau rusak.</string>
+    <string name="edit_name">Ubah Nama</string>
+    <string name="name_hint">Nama Anda</string>
+
+    <!-- PIN -->
+    <string name="pin_title">Masukkan PIN</string>
+    <string name="pin_new">Buat PIN Baru</string>
+    <string name="pin_confirm">Konfirmasi PIN</string>
+    <string name="pin_enter">Masukkan PIN 6 digit Anda</string>
+    <string name="pin_create">Buat PIN 6 digit baru</string>
+    <string name="pin_re_enter">Masukkan ulang PIN Anda</string>
+    <string name="pin_wrong">PIN salah. Coba lagi.</string>
+    <string name="pin_mismatch">PIN tidak cocok. Coba lagi.</string>
+    <string name="pin_updated">PIN keamanan berhasil diperbarui!</string>
+    <string name="pin_security_title">Keamanan Finora</string>
+    <string name="pin_active">PIN Aktif</string>
+    <string name="biometric_active">Biometrik Aktif</string>
+    <string name="unlock_app">Buka Kunci</string>
+    <string name="delete_pin">⌫</string>
+
+    <!-- Financial Tips -->
+    <string name="tips_title">Tips Finansial Hari Ini</string>
+
+    <!-- Months Indonesian -->
+    <string-array name="months_indonesian">
+        <item>Jan</item>
+        <item>Feb</item>
+        <item>Mar</item>
+        <item>Apr</item>
+        <item>Mei</item>
+        <item>Jun</item>
+        <item>Jul</item>
+        <item>Agt</item>
+        <item>Sep</item>
+        <item>Okt</item>
+        <item>Nov</item>
+        <item>Des</item>
+    </string-array>
+
+    <string-array name="months_full_indonesian">
+        <item>Januari</item>
+        <item>Februari</item>
+        <item>Maret</item>
+        <item>April</item>
+        <item>Mei</item>
+        <item>Juni</item>
+        <item>Juli</item>
+        <item>Agustus</item>
+        <item>September</item>
+        <item>Oktober</item>
+        <item>November</item>
+        <item>Desember</item>
+    </string-array>
+</resources>
